@@ -1,14 +1,38 @@
 import fs from "fs/promises";
 import path from "path";
 import RepoCard from "@/components/RepoCard";
-import type { RepoWithHistory } from "@/lib/db";
 
-async function getRepos(): Promise<RepoWithHistory[]> {
+interface RepoLightweight {
+  id: number;
+  name: string;
+  full_name: string;
+  description: string;
+  html_url: string;
+  stargazers_count: number;
+  forks_count: number;
+  open_issues_count: number;
+  language: string;
+  topics: string[];
+  created_at: string;
+  updated_at: string;
+  pushed_at: string;
+  owner_login: string;
+  owner_avatar: string;
+  owner_url: string;
+  history_count: number;
+  last_analyzed_at?: string;
+  analysis_summary?: string;
+  hv_insights?: string;
+  star_change_7d?: number;
+}
+
+async function getRepos(): Promise<RepoLightweight[]> {
   try {
-    const dataPath = path.join(process.cwd(), "data", "repos.json");
+    // 使用优化后的轻量数据
+    const dataPath = path.join(process.cwd(), "data", "repos-lightweight.json");
     const content = await fs.readFile(dataPath, "utf-8");
-    const repos: RepoWithHistory[] = JSON.parse(content);
-    return repos.sort((a, b) => b.stargazers_count - a.stargazers_count).slice(0, 24);
+    const repos: RepoLightweight[] = JSON.parse(content);
+    return repos.slice(0, 24); // 只取前24个
   } catch {
     return [];
   }
@@ -24,9 +48,21 @@ async function getStats() {
   }
 }
 
+async function getAllReposCount(): Promise<number> {
+  try {
+    const dataPath = path.join(process.cwd(), "data", "repos.json");
+    const content = await fs.readFile(dataPath, "utf-8");
+    const repos = JSON.parse(content);
+    return repos.length;
+  } catch {
+    return 0;
+  }
+}
+
 export default async function Home() {
   const repos = await getRepos();
   const stats = await getStats();
+  const totalCount = await getAllReposCount();
 
   return (
     <main>
@@ -39,35 +75,33 @@ export default async function Home() {
             每日自动抓取，深度分析，洞察趋势
           </p>
 
-          {stats && (
-            <div className="hero-stats">
-              <div className="stat">
-                <span className="stat-value">{stats.total_repos || repos.length}</span>
-                <span className="stat-label">追踪项目</span>
-              </div>
-              <div className="stat">
-                <span className="stat-value">{stats.keywords || 0}</span>
-                <span className="stat-label">监控关键词</span>
-              </div>
-              <div className="stat">
-                <span className="stat-value">{stats.new_repos || 0}</span>
-                <span className="stat-label">今日新增</span>
-              </div>
+          <div className="hero-stats">
+            <div className="stat">
+              <span className="stat-value">{totalCount || repos.length}</span>
+              <span className="stat-label">追踪项目</span>
             </div>
-          )}
+            <div className="stat">
+              <span className="stat-value">{stats?.keywords || 0}</span>
+              <span className="stat-label">监控关键词</span>
+            </div>
+            <div className="stat">
+              <span className="stat-value">{stats?.new_repos || 0}</span>
+              <span className="stat-label">今日新增</span>
+            </div>
+          </div>
         </div>
       </section>
 
       {/* 项目榜单 */}
       <section style={{ padding: "4rem 0" }}>
         <div className="container">
-          <h2 className="section-title">🔥 热门项目榜</h2>
+          <h2 className="section-title">🔥 热门项目榜 TOP 24</h2>
 
           {repos.length === 0 ? (
             <div className="empty-state">
               <div className="empty-state-icon">📊</div>
               <p>暂无数据，请先运行抓取脚本</p>
-              <code>node scripts/fetch.ts</code>
+              <code>npm run fetch</code>
             </div>
           ) : (
             <div className="grid grid-3">

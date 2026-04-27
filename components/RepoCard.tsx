@@ -1,8 +1,29 @@
 import Link from "next/link";
-import type { RepoWithHistory } from "@/lib/db";
 
 interface RepoCardProps {
-  repo: RepoWithHistory;
+  repo: {
+    id: number;
+    name: string;
+    full_name: string;
+    description: string;
+    html_url: string;
+    stargazers_count: number;
+    forks_count: number;
+    open_issues_count?: number;
+    language: string;
+    topics?: string[];
+    created_at: string;
+    updated_at: string;
+    pushed_at: string;
+    owner_login: string;
+    owner_avatar: string;
+    owner_url: string;
+    history_count: number;
+    last_analyzed_at?: string;
+    analysis_summary?: string;
+    hv_insights?: string;
+    star_change_7d?: number;
+  };
 }
 
 const LANGUAGE_COLORS: Record<string, string> = {
@@ -20,9 +41,7 @@ const LANGUAGE_COLORS: Record<string, string> = {
 
 export default function RepoCard({ repo }: RepoCardProps) {
   const langColor = LANGUAGE_COLORS[repo.language || ""] || "#8b949e";
-  const growth = repo.history && repo.history.length >= 2
-    ? repo.stargazers_count - (repo.history[repo.history.length - 2]?.stars || repo.stargazers_count)
-    : 0;
+  const growth = repo.star_change_7d || 0;
 
   return (
     <article className="card" style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
