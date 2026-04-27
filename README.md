@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 宝安小熊AI - GitHub AI 项目情报站
 
-## Getting Started
+🧚 黑神话悟空风格的 GitHub AI 项目监控系统
 
-First, run the development server:
+## 功能特性
+
+- 🔍 **每日自动抓取** - 追踪 GitHub 上 AI/Agent/Claude 相关的热门项目
+- 📈 **增长趋势追踪** - 记录 star 变化，发现增长最快的项目
+- 🧠 **深度分析** - 使用横纵分析法 (hv-analysis) 对项目进行深度研究
+- 🔄 **自进化机制** - 自动发现新的相关概念和关键词
+- ⏰ **定时任务** - 通过 hermes 每日自动执行
+
+## 快速开始
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run fetch    # 抓取数据
+npm run dev      # 启动开发服务器
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 技术栈
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **前端**: Next.js 15 (App Router)
+- **样式**: CSS Variables (黑神话风格)
+- **数据**: JSON 文件存储
+- **自动化**: Hermes Agent
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 定时任务
 
-## Learn More
+已在 hermes 中配置每日早上 9 点自动执行。
 
-To learn more about Next.js, take a look at the following resources:
+## 部署
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run build
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+部署到 Vercel：`vercel --prod`

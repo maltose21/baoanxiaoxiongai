@@ -1,0 +1,271 @@
+[
+  {
+    "repo_id": 132750724,
+    "repo_name": "codecrafters-io/build-your-own-x",
+    "analysis_type": "quick",
+    "content": "\n## codecrafters-io/build-your-own-x\n\n**一句话概述**: Master programming by recreating your favorite technologies from scratch.\n\n**核心标签**: awesome-list / free / programming / tutorial-code / tutorial-exercises\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 493,967 |\n| 🍴 Forks | 46,782 |\n| 📝 Issues | 468 |\n| 💻 语言 | Markdown |\n| Fork/Star 比 | 9.5% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 📌 Fork 率较低，可能偏应用层\n- 🔥 Issue 多，可能处于活跃开发期\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/codecrafters-io/build-your-own-x\n**创建于**: 2018/5/9\n**最后更新**: 2026/2/21\n",
+    "keywords_found": [
+      "awesome-list",
+      "free",
+      "programming",
+      "tutorial-code",
+      "tutorial-exercises",
+      "tutorials"
+    ],
+    "id": "1777024610242-aim58z2",
+    "created_at": "2026-04-24T09:56:50.242Z"
+  },
+  {
+    "repo_id": 21737465,
+    "repo_name": "sindresorhus/awesome",
+    "analysis_type": "quick",
+    "content": "\n## sindresorhus/awesome\n\n**一句话概述**: 😎 Awesome lists about all kinds of interesting topics\n\n**核心标签**: awesome / awesome-list / lists / resources / unicorns\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 458,483 |\n| 🍴 Forks | 34,438 |\n| 📝 Issues | 67 |\n| 💻 语言 | 未知 |\n| Fork/Star 比 | 7.5% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 📌 Fork 率较低，可能偏应用层\n- ⚠️ 有一定 Issue，需关注\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/sindresorhus/awesome\n**创建于**: 2014/7/11\n**最后更新**: 2026/4/20\n",
+    "keywords_found": [
+      "awesome",
+      "awesome-list",
+      "lists",
+      "resources",
+      "unicorns"
+    ],
+    "id": "1777024610243-nq705ev",
+    "created_at": "2026-04-24T09:56:50.243Z"
+  },
+  {
+    "repo_id": 28457823,
+    "repo_name": "freeCodeCamp/freeCodeCamp",
+    "analysis_type": "quick",
+    "content": "\n## freeCodeCamp/freeCodeCamp\n\n**一句话概述**: freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.\n\n**核心标签**: careers / certification / community / curriculum / d3\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 443,473 |\n| 🍴 Forks | 44,370 |\n| 📝 Issues | 184 |\n| 💻 语言 | TypeScript |\n| Fork/Star 比 | 10.0% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 👍 中等社区活跃度\n- 🔥 Issue 多，可能处于活跃开发期\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/freeCodeCamp/freeCodeCamp\n**创建于**: 2014/12/25\n**最后更新**: 2026/4/24\n",
+    "keywords_found": [
+      "careers",
+      "certification",
+      "community",
+      "curriculum",
+      "d3",
+      "education",
+      "freecodecamp",
+      "javascript",
+      "learn-to-code",
+      "math",
+      "nodejs",
+      "nonprofits",
+      "programming",
+      "react",
+      "teachers"
+    ],
+    "id": "1777024610243-tvrgpr5",
+    "created_at": "2026-04-24T09:56:50.243Z"
+  },
+  {
+    "repo_id": 54346799,
+    "repo_name": "public-apis/public-apis",
+    "analysis_type": "quick",
+    "content": "\n## public-apis/public-apis\n\n**一句话概述**: A collective list of free APIs\n\n**核心标签**: api / apis / dataset / development / free\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 426,168 |\n| 🍴 Forks | 46,488 |\n| 📝 Issues | 1298 |\n| 💻 语言 | Python |\n| Fork/Star 比 | 10.9% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 👍 中等社区活跃度\n- 🔥 Issue 多，可能处于活跃开发期\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/public-apis/public-apis\n**创建于**: 2016/3/21\n**最后更新**: 2026/3/19\n",
+    "keywords_found": [
+      "api",
+      "apis",
+      "dataset",
+      "development",
+      "free",
+      "list",
+      "lists",
+      "open-source",
+      "public",
+      "public-api",
+      "public-apis",
+      "resources",
+      "software"
+    ],
+    "id": "1777024610244-22f22h1",
+    "created_at": "2026-04-24T09:56:50.244Z"
+  },
+  {
+    "repo_id": 1103012935,
+    "repo_name": "openclaw/openclaw",
+    "analysis_type": "quick",
+    "content": "\n## openclaw/openclaw\n\n**一句话概述**: Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞 \n\n**核心标签**: ai / assistant / crustacean / molty / openclaw\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 363,197 |\n| 🍴 Forks | 74,250 |\n| 📝 Issues | 19127 |\n| 💻 语言 | TypeScript |\n| Fork/Star 比 | 20.4% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 👍 中等社区活跃度\n- 🔥 Issue 多，可能处于活跃开发期\n- 🤖 明确属于 AI 领域\n\n### 技术判断\n\n\n**AI 方向**: 该项目属于 AI/ML 领域，具体方向需进一步研究。\n\n\n\n**GitHub**: https://github.com/openclaw/openclaw\n**创建于**: 2025/11/24\n**最后更新**: 2026/4/24\n",
+    "keywords_found": [
+      "ai",
+      "assistant",
+      "crustacean",
+      "molty",
+      "openclaw",
+      "own-your-data",
+      "personal"
+    ],
+    "id": "1777024610244-j9xj7di",
+    "created_at": "2026-04-24T09:56:50.244Z"
+  },
+  {
+    "repo_id": 132750724,
+    "repo_name": "codecrafters-io/build-your-own-x",
+    "analysis_type": "quick",
+    "content": "\n## codecrafters-io/build-your-own-x\n\n**一句话概述**: Master programming by recreating your favorite technologies from scratch.\n\n**核心标签**: awesome-list / free / programming / tutorial-code / tutorial-exercises\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 493,969 |\n| 🍴 Forks | 46,783 |\n| 📝 Issues | 468 |\n| 💻 语言 | Markdown |\n| Fork/Star 比 | 9.5% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 📌 Fork 率较低，可能偏应用层\n- 🔥 Issue 多，可能处于活跃开发期\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/codecrafters-io/build-your-own-x\n**创建于**: 2018/5/9\n**最后更新**: 2026/2/21\n",
+    "keywords_found": [
+      "awesome-list",
+      "free",
+      "programming",
+      "tutorial-code",
+      "tutorial-exercises",
+      "tutorials"
+    ],
+    "id": "1777024837136-u7aul68",
+    "created_at": "2026-04-24T10:00:37.136Z"
+  },
+  {
+    "repo_id": 21737465,
+    "repo_name": "sindresorhus/awesome",
+    "analysis_type": "quick",
+    "content": "\n## sindresorhus/awesome\n\n**一句话概述**: 😎 Awesome lists about all kinds of interesting topics\n\n**核心标签**: awesome / awesome-list / lists / resources / unicorns\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 458,483 |\n| 🍴 Forks | 34,438 |\n| 📝 Issues | 67 |\n| 💻 语言 | 未知 |\n| Fork/Star 比 | 7.5% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 📌 Fork 率较低，可能偏应用层\n- ⚠️ 有一定 Issue，需关注\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/sindresorhus/awesome\n**创建于**: 2014/7/11\n**最后更新**: 2026/4/20\n",
+    "keywords_found": [
+      "awesome",
+      "awesome-list",
+      "lists",
+      "resources",
+      "unicorns"
+    ],
+    "id": "1777024837137-3pghj42",
+    "created_at": "2026-04-24T10:00:37.137Z"
+  },
+  {
+    "repo_id": 28457823,
+    "repo_name": "freeCodeCamp/freeCodeCamp",
+    "analysis_type": "quick",
+    "content": "\n## freeCodeCamp/freeCodeCamp\n\n**一句话概述**: freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.\n\n**核心标签**: careers / certification / community / curriculum / d3\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 443,473 |\n| 🍴 Forks | 44,370 |\n| 📝 Issues | 184 |\n| 💻 语言 | TypeScript |\n| Fork/Star 比 | 10.0% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 👍 中等社区活跃度\n- 🔥 Issue 多，可能处于活跃开发期\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/freeCodeCamp/freeCodeCamp\n**创建于**: 2014/12/25\n**最后更新**: 2026/4/24\n",
+    "keywords_found": [
+      "careers",
+      "certification",
+      "community",
+      "curriculum",
+      "d3",
+      "education",
+      "freecodecamp",
+      "javascript",
+      "learn-to-code",
+      "math",
+      "nodejs",
+      "nonprofits",
+      "programming",
+      "react",
+      "teachers"
+    ],
+    "id": "1777024837137-dwrt4o0",
+    "created_at": "2026-04-24T10:00:37.137Z"
+  },
+  {
+    "repo_id": 54346799,
+    "repo_name": "public-apis/public-apis",
+    "analysis_type": "quick",
+    "content": "\n## public-apis/public-apis\n\n**一句话概述**: A collective list of free APIs\n\n**核心标签**: api / apis / dataset / development / free\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 426,168 |\n| 🍴 Forks | 46,488 |\n| 📝 Issues | 1298 |\n| 💻 语言 | Python |\n| Fork/Star 比 | 10.9% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 👍 中等社区活跃度\n- 🔥 Issue 多，可能处于活跃开发期\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/public-apis/public-apis\n**创建于**: 2016/3/21\n**最后更新**: 2026/3/19\n",
+    "keywords_found": [
+      "api",
+      "apis",
+      "dataset",
+      "development",
+      "free",
+      "list",
+      "lists",
+      "open-source",
+      "public",
+      "public-api",
+      "public-apis",
+      "resources",
+      "software"
+    ],
+    "id": "1777024837138-5keu0sx",
+    "created_at": "2026-04-24T10:00:37.138Z"
+  },
+  {
+    "repo_id": 13491895,
+    "repo_name": "EbookFoundation/free-programming-books",
+    "analysis_type": "quick",
+    "content": "\n## EbookFoundation/free-programming-books\n\n**一句话概述**: :books: Freely available programming books\n\n**核心标签**: books / education / hacktoberfest / list / resource\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 385,965 |\n| 🍴 Forks | 66,125 |\n| 📝 Issues | 79 |\n| 💻 语言 | Python |\n| Fork/Star 比 | 17.1% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 👍 中等社区活跃度\n- ⚠️ 有一定 Issue，需关注\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/EbookFoundation/free-programming-books\n**创建于**: 2013/10/11\n**最后更新**: 2026/4/20\n",
+    "keywords_found": [
+      "books",
+      "education",
+      "hacktoberfest",
+      "list",
+      "resource"
+    ],
+    "id": "1777024837138-m5cook1",
+    "created_at": "2026-04-24T10:00:37.138Z"
+  },
+  {
+    "repo_id": 132750724,
+    "repo_name": "codecrafters-io/build-your-own-x",
+    "analysis_type": "quick",
+    "content": "\n## codecrafters-io/build-your-own-x\n\n**一句话概述**: Master programming by recreating your favorite technologies from scratch.\n\n**核心标签**: awesome-list / free / programming / tutorial-code / tutorial-exercises\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 493,971 |\n| 🍴 Forks | 46,785 |\n| 📝 Issues | 468 |\n| 💻 语言 | Markdown |\n| Fork/Star 比 | 9.5% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 📌 Fork 率较低，可能偏应用层\n- 🔥 Issue 多，可能处于活跃开发期\n- ↗️ 稳定增长 (+2 stars)\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/codecrafters-io/build-your-own-x\n**创建于**: 2018/5/9\n**最后更新**: 2026/2/21\n",
+    "keywords_found": [
+      "awesome-list",
+      "free",
+      "programming",
+      "tutorial-code",
+      "tutorial-exercises",
+      "tutorials"
+    ],
+    "id": "1777025256475-465xk83",
+    "created_at": "2026-04-24T10:07:36.475Z"
+  },
+  {
+    "repo_id": 21737465,
+    "repo_name": "sindresorhus/awesome",
+    "analysis_type": "quick",
+    "content": "\n## sindresorhus/awesome\n\n**一句话概述**: 😎 Awesome lists about all kinds of interesting topics\n\n**核心标签**: awesome / awesome-list / lists / resources / unicorns\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 458,484 |\n| 🍴 Forks | 34,439 |\n| 📝 Issues | 67 |\n| 💻 语言 | 未知 |\n| Fork/Star 比 | 7.5% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 📌 Fork 率较低，可能偏应用层\n- ⚠️ 有一定 Issue，需关注\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/sindresorhus/awesome\n**创建于**: 2014/7/11\n**最后更新**: 2026/4/20\n",
+    "keywords_found": [
+      "awesome",
+      "awesome-list",
+      "lists",
+      "resources",
+      "unicorns"
+    ],
+    "id": "1777025256475-6f98kcg",
+    "created_at": "2026-04-24T10:07:36.475Z"
+  },
+  {
+    "repo_id": 28457823,
+    "repo_name": "freeCodeCamp/freeCodeCamp",
+    "analysis_type": "quick",
+    "content": "\n## freeCodeCamp/freeCodeCamp\n\n**一句话概述**: freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.\n\n**核心标签**: careers / certification / community / curriculum / d3\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 443,474 |\n| 🍴 Forks | 44,370 |\n| 📝 Issues | 184 |\n| 💻 语言 | TypeScript |\n| Fork/Star 比 | 10.0% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 👍 中等社区活跃度\n- 🔥 Issue 多，可能处于活跃开发期\n- ↗️ 稳定增长 (+1 stars)\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/freeCodeCamp/freeCodeCamp\n**创建于**: 2014/12/25\n**最后更新**: 2026/4/24\n",
+    "keywords_found": [
+      "careers",
+      "certification",
+      "community",
+      "curriculum",
+      "d3",
+      "education",
+      "freecodecamp",
+      "javascript",
+      "learn-to-code",
+      "math",
+      "nodejs",
+      "nonprofits",
+      "programming",
+      "react",
+      "teachers"
+    ],
+    "id": "1777025256476-qydgqh7",
+    "created_at": "2026-04-24T10:07:36.476Z"
+  },
+  {
+    "repo_id": 54346799,
+    "repo_name": "public-apis/public-apis",
+    "analysis_type": "quick",
+    "content": "\n## public-apis/public-apis\n\n**一句话概述**: A collective list of free APIs\n\n**核心标签**: api / apis / dataset / development / free\n\n### 基础数据\n| 指标 | 数值 |\n|------|------|\n| ⭐ Stars | 426,168 |\n| 🍴 Forks | 46,488 |\n| 📝 Issues | 1298 |\n| 💻 语言 | Python |\n| Fork/Star 比 | 10.9% |\n\n### 快速洞察\n- 🏆 顶级热门项目，行业标杆\n- 👍 中等社区活跃度\n- 🔥 Issue 多，可能处于活跃开发期\n\n### 技术判断\n\n\n\n\n**GitHub**: https://github.com/public-apis/public-apis\n**创建于**: 2016/3/21\n**最后更新**: 2026/3/19\n",
+    "keywords_found": [
+      "api",
+      "apis",
+      "dataset",
+      "development",
+      "free",
+      "list",
+      "lists",
+      "open-source",
+      "public",
+      "public-api",
+      "public-apis",
+      "resources",
+      "software"
+    ],
+    "id": "1777025256477-4xmozhi",
+    "created_at": "2026-04-24T10:07:36.477Z"
+  }
+]

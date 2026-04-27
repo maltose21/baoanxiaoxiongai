@@ -1,0 +1,42 @@
+[
+  {
+    "id": "hv-132750724-1777024492182",
+    "repo_id": 132750724,
+    "repo_name": "codecrafters-io/build-your-own-x",
+    "url": "https://github.com/codecrafters-io/build-your-own-x",
+    "prompt": "请使用横纵分析法（hv-analysis）深度研究 **codecrafters-io/build-your-own-x**。\n\n## 项目基本信息\n- **GitHub**: https://github.com/codecrafters-io/build-your-own-x\n- **描述**: Master programming by recreating your favorite technologies from scratch.\n- **语言**: Markdown\n- **Star数**: 493,965\n- **Fork数**: 46,782\n- **主题**: awesome-list, free, programming, tutorial-code, tutorial-exercises, tutorials\n\n## 研究要求\n请输出完整的横纵分析报告，包括：\n1. **纵向分析**：起源、创始人、发展历程、关键里程碑\n2. **横向分析**：竞品对比、差异化优势、市场定位\n3. **交叉洞察**：发展趋势、适用场景、可借鉴之处\n\n完成后将报告保存到 data/hv_reports/build-your-own-x.md",
+    "created_at": "2026-04-24T09:54:52.182Z"
+  },
+  {
+    "id": "hv-21737465-1777024492182",
+    "repo_id": 21737465,
+    "repo_name": "sindresorhus/awesome",
+    "url": "https://github.com/sindresorhus/awesome",
+    "prompt": "请使用横纵分析法（hv-analysis）深度研究 **sindresorhus/awesome**。\n\n## 项目基本信息\n- **GitHub**: https://github.com/sindresorhus/awesome\n- **描述**: 😎 Awesome lists about all kinds of interesting topics\n- **语言**: 未知\n- **Star数**: 458,483\n- **Fork数**: 34,438\n- **主题**: awesome, awesome-list, lists, resources, unicorns\n\n## 研究要求\n请输出完整的横纵分析报告，包括：\n1. **纵向分析**：起源、创始人、发展历程、关键里程碑\n2. **横向分析**：竞品对比、差异化优势、市场定位\n3. **交叉洞察**：发展趋势、适用场景、可借鉴之处\n\n完成后将报告保存到 data/hv_reports/awesome.md",
+    "created_at": "2026-04-24T09:54:52.182Z"
+  },
+  {
+    "id": "hv-54346799-1777024492182",
+    "repo_id": 54346799,
+    "repo_name": "public-apis/public-apis",
+    "url": "https://github.com/public-apis/public-apis",
+    "prompt": "请使用横纵分析法（hv-analysis）深度研究 **public-apis/public-apis**。\n\n## 项目基本信息\n- **GitHub**: https://github.com/public-apis/public-apis\n- **描述**: A collective list of free APIs\n- **语言**: Python\n- **Star数**: 426,167\n- **Fork数**: 46,488\n- **主题**: api, apis, dataset, development, free, list, lists, open-source, public, public-api, public-apis, resources, software\n\n## 研究要求\n请输出完整的横纵分析报告，包括：\n1. **纵向分析**：起源、创始人、发展历程、关键里程碑\n2. **横向分析**：竞品对比、差异化优势、市场定位\n3. **交叉洞察**：发展趋势、适用场景、可借鉴之处\n\n完成后将报告保存到 data/hv_reports/public-apis.md",
+    "created_at": "2026-04-24T09:54:52.182Z"
+  },
+  {
+    "id": "hv-1103012935-1777024492182",
+    "repo_id": 1103012935,
+    "repo_name": "openclaw/openclaw",
+    "url": "https://github.com/openclaw/openclaw",
+    "prompt": "请使用横纵分析法（hv-analysis）深度研究 **openclaw/openclaw**。\n\n## 项目基本信息\n- **GitHub**: https://github.com/openclaw/openclaw\n- **描述**: Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞 \n- **语言**: TypeScript\n- **Star数**: 363,197\n- **Fork数**: 74,250\n- **主题**: ai, assistant, crustacean, molty, openclaw, own-your-data, personal\n\n## 研究要求\n请输出完整的横纵分析报告，包括：\n1. **纵向分析**：起源、创始人、发展历程、关键里程碑\n2. **横向分析**：竞品对比、差异化优势、市场定位\n3. **交叉洞察**：发展趋势、适用场景、可借鉴之处\n\n完成后将报告保存到 data/hv_reports/openclaw.md",
+    "created_at": "2026-04-24T09:54:52.182Z"
+  },
+  {
+    "id": "hv-85077558-1777024492182",
+    "repo_id": 85077558,
+    "repo_name": "kamranahmedse/developer-roadmap",
+    "url": "https://github.com/kamranahmedse/developer-roadmap",
+    "prompt": "请使用横纵分析法（hv-analysis）深度研究 **kamranahmedse/developer-roadmap**。\n\n## 项目基本信息\n- **GitHub**: https://github.com/kamranahmedse/developer-roadmap\n- **描述**: Interactive roadmaps, guides and other educational content to help developers grow in their careers.\n- **语言**: TypeScript\n- **Star数**: 353,508\n- **Fork数**: 43,963\n- **主题**: angular-roadmap, backend-roadmap, blockchain-roadmap, computer-science, dba-roadmap, developer-roadmap, devops-roadmap, frontend-roadmap, go-roadmap, java-roadmap, javascript-roadmap, nodejs-roadmap, python-roadmap, qa-roadmap, react-roadmap, roadmap, software-architect-roadmap, vue-roadmap\n\n## 研究要求\n请输出完整的横纵分析报告，包括：\n1. **纵向分析**：起源、创始人、发展历程、关键里程碑\n2. **横向分析**：竞品对比、差异化优势、市场定位\n3. **交叉洞察**：发展趋势、适用场景、可借鉴之处\n\n完成后将报告保存到 data/hv_reports/developer-roadmap.md",
+    "created_at": "2026-04-24T09:54:52.182Z"
+  }
+]
